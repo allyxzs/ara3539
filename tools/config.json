@@ -1,0 +1,33 @@
+{
+ "n": 3539,
+ "name": "Night & Long Exposure Practice Coach",
+ "function": "plans a gentle practice routine for night frames: sessions, frames, review time and a 4-week goal",
+ "palette": "#818cf8",
+ "layout": "grid",
+ "port": 35390,
+ "defaults": [
+  3.0,
+  60.0,
+  10.0,
+  25.0
+ ],
+ "result": [
+  3.0,
+  30.0,
+  45.0,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Frames per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Frames per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M84 14 A48 48 0 1 0 84 106 A38 38 0 1 1 84 14Z\" fill=\"#818cf8\"/><circle cx=\"94\" cy=\"34\" r=\"5\" fill=\"#818cf8\"/></svg>"
+}
